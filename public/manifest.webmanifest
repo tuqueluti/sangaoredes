@@ -1,0 +1,17 @@
+{
+  "name": "Sangão Redes Esportivas",
+  "short_name": "Sangão Redes",
+  "description": "A rede que conecta o esporte. Desde 1996 em Araranguá/SC fabricando redes esportivas, telas de proteção e estruturas profissionais.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/images/logo-sangao-oficial.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
