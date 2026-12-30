@@ -48,20 +48,19 @@ export const EditorialSplit: React.FC<EditorialSplitProps> = ({
               <WordMaskHeading
                 id="titulo-manifesto"
                 as="h1"
-                indentFirstLine
                 lines={['A REDE QUE CONECTA', 'O ESPORTE.']}
                 className="font-display font-black uppercase text-[#FBFBFB] text-[38px] sm:text-[56px] lg:text-[78px] leading-[0.95] tracking-[-0.03em] max-w-[1100px]"
               />
 
-              <p className="mt-7 md:ml-[12%] text-lg md:text-xl font-medium text-[#FBFBFB] max-w-[660px] leading-snug">
+              <p className="mt-7 text-lg md:text-xl font-medium text-[#FBFBFB] max-w-[660px] leading-snug">
                 {COMPANY_INFO.conceptDivider}
               </p>
 
-              <p className="mt-4 md:ml-[12%] text-base text-[#B3B3B3] max-w-[660px] leading-relaxed">
+              <p className="mt-4 text-base text-[#B3B3B3] max-w-[660px] leading-relaxed">
                 {COMPANY_INFO.originStory}
               </p>
 
-              <div className="mt-8 md:ml-[12%] flex flex-wrap items-center gap-3.5">
+              <div className="mt-8 flex flex-wrap items-center gap-3.5">
                 <EquinoxButton href="#produtos" variant="solid-red">
                   Explorar Produtos
                 </EquinoxButton>
